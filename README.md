@@ -21,6 +21,11 @@ or alter game network traffic.
 See [architecture](docs/architecture.md), [data and use policy](docs/PROJECT-AND-DATA-POLICY.md),
 and [build and release notes](docs/build-and-release.md).
 
+The [project documentation site](https://armyja.github.io/genshin-realtime-location-tracker/)
+provides a navigable, searchable version of the architecture, policy, and module
+guides. It is built from these source documents with Hugo and deployed through
+GitHub Pages.
+
 ## Local setup
 
 The point API listens on `127.0.0.1:8787`. The tracker listens on port `8789`

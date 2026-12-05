@@ -1,0 +1,55 @@
+title: &siteTitle 原神实时位置追踪助手
+baseURL: https://armyja.github.io/genshin-realtime-location-tracker/
+defaultContentLanguage: zh
+enableGitInfo: true
+enableRobotsTXT: true
+enableEmoji: true
+timeZone: Asia/Shanghai
+
+languages:
+  zh:
+    label: 简体中文
+    locale: zh-CN
+    weight: 1
+    title: *siteTitle
+    hasCJKLanguage: true
+    params:
+      description: 非官方本地游戏位置追踪辅助工具的架构、安卓悬浮窗、定位服务、点位 API 与数据获取说明。
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+    parser:
+      attribute:
+        block: true
+      wrapStandAloneImageWithinParagraph: false
+  highlight:
+    noClasses: false
+
+outputs:
+  home: [HTML, RSS, markdown, LLMS]
+  page: [HTML, markdown]
+  section: [HTML, RSS, print, markdown]
+
+params:
+  offline_search: true
+  github_repo: https://github.com/armyja/genshin-realtime-location-tracker
+  github_branch: main
+  copyright:
+    authors: armyja
+    from_year: 2026
+  footer_center_info: "原神实时位置追踪助手 · 项目文档"
+  ui:
+    preset: paper
+    preset_menu: [paper, slate, ink, terminal]
+    dark_mode: true
+    section_index: cards
+    blog_index: cards
+    sidebar_menu_foldable: true
+    sidebar_icon_policy: groups
+    backlinks: true
+
+module:
+  imports:
+    - path: github.com/pgsty/oink

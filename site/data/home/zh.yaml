@@ -1,0 +1,49 @@
+sections: [hero, cards, cta]
+
+hero:
+  align: center
+  eyebrow: 本地实时定位 · 安卓悬浮窗 · 图像匹配
+  title_lines:
+    - words: [{ text: 原神实时位置追踪助手 }]
+    - words: [{ text: 从屏幕画面识别位置，显示附近目标。 }]
+  lead: 独立开发的本地辅助工具。包括安卓悬浮窗、截图定位服务、本地点位 API 和地图用户脚本；不修改游戏客户端或读取游戏进程。
+  actions:
+    - { label: 查看系统架构, url: docs/architecture/, icon: fa-solid fa-diagram-project, style: primary }
+    - { label: 阅读数据边界, url: docs/data-policy/, icon: fa-solid fa-shield-halved, style: ghost }
+
+cards:
+  eyebrow: 项目文档
+  title: 按模块了解与部署
+  columns: 3
+  items:
+    - title: 系统架构
+      desc: 安卓悬浮窗、图像定位、点位查询与浏览器地图脚本之间的数据流。
+      icon: fa-solid fa-diagram-project
+      url: docs/architecture/
+    - title: 项目用途与数据边界
+      desc: 最小必要获取、本地缓存、限速停止策略、版权范围与非侵入式追踪。
+      icon: fa-solid fa-shield-halved
+      url: docs/data-policy/
+    - title: 安卓悬浮窗
+      desc: Android 源码结构、构建要求、服务地址设置和点位过滤与操作历史说明。
+      icon: fa-solid fa-mobile-screen
+      url: docs/android/
+    - title: 截图定位服务
+      desc: 图像匹配、地图索引准备、局域网服务端口和本地缓存说明。
+      icon: fa-solid fa-location-crosshairs
+      url: docs/tracker/
+    - title: 本地点位 API
+      desc: 本地 SQLite、附近点位查询、手动数据导入和描述队列开关。
+      icon: fa-solid fa-database
+      url: docs/point-api/
+    - title: 地图用户脚本
+      desc: 模块化源码、双地图交互、标记同步和单文件构建方式。
+      icon: fa-solid fa-map
+      url: docs/userscript/
+
+cta:
+  title: 先理解边界，再开始部署。
+  text: 项目不分发地图数据或匹配索引。运行数据获取命令前，请先阅读数据政策并确认来源服务的规则。
+  label: 浏览全部技术文档
+  url: docs/
+  style: primary

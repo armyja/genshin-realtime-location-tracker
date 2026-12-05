@@ -41,6 +41,13 @@ dist/
 *.dex
 *.class
 
+# Hugo documentation site build output and generated source mirrors
+site/public/
+site/resources/
+site/.hugo_build.lock
+site/content/docs/*.md
+!site/content/docs/_index.md
+
 # Personal captures, saves, and OS/editor files
 *.sav
 *.log
