@@ -7,7 +7,8 @@ Hugo content and rewrites links for the site.
 
 ## Build locally
 
-Requirements: Hugo Extended and Go (see `go.mod`). From the repository root:
+Requirements: Hugo Extended 0.169 or newer and Go 1.27.4 (see `go.mod`). From
+the repository root:
 
 ```sh
 go -C site mod download
