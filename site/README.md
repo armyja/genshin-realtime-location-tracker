@@ -1,9 +1,16 @@
 # Documentation site
 
 The documentation site follows the Hugo + OINK setup used by the local
-LocalDictation project. The Markdown files in the repository root and module
-directories remain canonical; `scripts/build_docs_site.py` mirrors them into
-Hugo content and rewrites links for the site.
+LocalDictation project. Chinese is the default language at the site root;
+English is available under `/en/`, with the theme's language selector linking
+matching pages.
+
+The original English Markdown in the repository root and module directories is
+the source for English pages. Chinese translations are maintained under
+`site/translations/zh/`; the Chinese point-filter design note remains canonical
+under `apps/android/docs/`. The English translation of that Chinese-only note
+is under `site/translations/en/`. `scripts/build_docs_site.py` generates the
+language-specific Hugo pages and rewrites links for each version.
 
 ## Build locally
 
@@ -17,9 +24,10 @@ cd site
 hugo server
 ```
 
-Edit the canonical documents under `docs/`, `apps/`, `services/`, or
-`plugins/`. Generated pages under `site/content/docs/` and rendered files under
-`site/public/` are ignored by Git.
+Edit English source documents under `docs/`, `apps/`, `services/`, or
+`plugins/`, and Chinese translations under `site/translations/zh/`. Generated
+pages under `site/content/docs/` and rendered files under `site/public/` are
+ignored by Git.
 
 GitHub Actions builds and deploys the site to GitHub Pages when documentation
 sources change. The expected project site URL is

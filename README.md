@@ -21,10 +21,10 @@ or alter game network traffic.
 See [architecture](docs/architecture.md), [data and use policy](docs/PROJECT-AND-DATA-POLICY.md),
 and [build and release notes](docs/build-and-release.md).
 
-The [project documentation site](https://armyja.github.io/genshin-realtime-location-tracker/)
-provides a navigable, searchable version of the architecture, policy, and module
-guides. It is built from these source documents with Hugo and deployed through
-GitHub Pages.
+The [Chinese project documentation site](https://armyja.github.io/genshin-realtime-location-tracker/)
+is the default. [English documentation](https://armyja.github.io/genshin-realtime-location-tracker/en/)
+is published separately. Both versions are built from source Markdown with
+Hugo and deployed through GitHub Pages.
 
 ## Local setup
 

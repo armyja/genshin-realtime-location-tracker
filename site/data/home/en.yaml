@@ -1,0 +1,49 @@
+sections: [hero, cards, cta]
+
+hero:
+  align: center
+  eyebrow: Local location tracking · Android overlay · Computer vision
+  title_lines:
+    - words: [{ text: Genshin Real-Time Location Tracker }]
+    - words: [{ text: Screen-based location with nearby targets. }]
+  lead: An independent local assistant with an Android overlay, screenshot tracker, local point API, and map userscript. It does not modify the game client or read game-process memory.
+  actions:
+    - { label: System architecture, url: docs/architecture/, icon: fa-solid fa-diagram-project, style: primary }
+    - { label: Data policy, url: docs/data-policy/, icon: fa-solid fa-shield-halved, style: ghost }
+
+cards:
+  eyebrow: Project documentation
+  title: Explore the system by module
+  columns: 3
+  items:
+    - title: System architecture
+      desc: Data flow among the Android overlay, image tracker, point queries, and browser map script.
+      icon: fa-solid fa-diagram-project
+      url: docs/architecture/
+    - title: Purpose and data policy
+      desc: Minimal data collection, local caching, stop-on-denial controls, copyright scope, and non-invasive tracking.
+      icon: fa-solid fa-shield-halved
+      url: docs/data-policy/
+    - title: Android overlay
+      desc: App source structure, build requirements, server address, point filters, and mark history plan.
+      icon: fa-solid fa-mobile-screen
+      url: docs/android/
+    - title: Screenshot tracker
+      desc: Image matching, local index preparation, LAN port, and local cache.
+      icon: fa-solid fa-location-crosshairs
+      url: docs/tracker/
+    - title: Local point API
+      desc: Local SQLite storage, nearby queries, manual imports, and description queue controls.
+      icon: fa-solid fa-database
+      url: docs/point-api/
+    - title: Map userscript
+      desc: Modular source, map controls, mark sync, and the single-file build.
+      icon: fa-solid fa-map
+      url: docs/userscript/
+
+cta:
+  title: Review the data boundaries before setup.
+  text: The project does not distribute map data or matching indexes. Read the data policy and check source-service rules before running any acquisition command.
+  label: Browse all documentation
+  url: docs/
+  style: primary

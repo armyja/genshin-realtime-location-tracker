@@ -1,6 +1,7 @@
 title: &siteTitle 原神实时位置追踪助手
 baseURL: https://armyja.github.io/genshin-realtime-location-tracker/
 defaultContentLanguage: zh
+defaultContentLanguageInSubdir: false
 enableGitInfo: true
 enableRobotsTXT: true
 enableEmoji: true
@@ -15,6 +16,16 @@ languages:
     hasCJKLanguage: true
     params:
       description: 非官方本地游戏位置追踪辅助工具的架构、安卓悬浮窗、定位服务、点位 API 与数据获取说明。
+      footer_center_info: "原神实时位置追踪助手 · 项目文档"
+  en:
+    label: English
+    locale: en-US
+    weight: 2
+    title: Genshin Real-Time Location Tracker
+    hasCJKLanguage: false
+    params:
+      description: "Documentation for the unofficial local Genshin Impact location assistant: Android overlay, image tracker, local point API, userscript, and data policy."
+      footer_center_info: "Genshin Real-Time Location Tracker · Documentation"
 
 markup:
   goldmark:
@@ -39,7 +50,6 @@ params:
   copyright:
     authors: armyja
     from_year: 2026
-  footer_center_info: "原神实时位置追踪助手 · 项目文档"
   ui:
     preset: paper
     preset_menu: [paper, slate, ink, terminal]

@@ -47,6 +47,7 @@ site/resources/
 site/.hugo_build.lock
 site/content/docs/*.md
 !site/content/docs/_index.md
+!site/content/docs/_index.en.md
 
 # Personal captures, saves, and OS/editor files
 *.sav
