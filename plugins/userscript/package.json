@@ -1,0 +1,16 @@
+{
+  "name": "genshin-realtime-location-tracker-userscript",
+  "private": true,
+  "version": "0.21.0",
+  "description": "Genshin real-time location tracker map userscript",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "watch": "vite build --watch"
+  },
+  "devDependencies": {
+    "vite": "^7.1.5",
+    "vite-plugin-monkey": "^7.1.9"
+  }
+}

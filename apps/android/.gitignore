@@ -1,0 +1,23 @@
+# ---- Gradle / 构建产物 ----
+.gradle/
+build/
+app/build/
+*.apk
+*.aab
+*.ap_
+*.dex
+local.properties
+
+# ---- IDE ----
+.idea/
+*.iml
+.vscode/
+captures/
+
+# ---- 运行日志(App 写出来的) ----
+*.log
+app-log-*.txt
+
+# ---- 系统 ----
+.DS_Store
+Thumbs.db

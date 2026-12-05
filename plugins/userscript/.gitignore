@@ -1,0 +1,4 @@
+node_modules/
+dist/
+*.bak
+_phase*.user.js

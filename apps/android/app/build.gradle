@@ -1,0 +1,32 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.yswb.locate'
+    compileSdk 33
+
+    defaultConfig {
+        applicationId "com.yswb.locate"
+        minSdk 26
+        targetSdk 33
+        versionCode 41
+        versionName "2.10.0-srvscreen"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+
+    lint {
+        abortOnError false
+        checkReleaseBuilds false
+    }
+}

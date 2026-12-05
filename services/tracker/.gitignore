@@ -1,0 +1,47 @@
+# ---- 派生数据 / 缓存(随时可删,会重新生成) ----
+__pycache__/
+*.pyc
+_recv/
+_imgcache/
+_mhytiles/
+crashes/
+*.log
+
+# ---- cvAutoTrack 的缓存(合计 300+ MB,自己准备,见 README) ----
+_cvautotrack/
+cvAutoTrack.dll
+cvAutoTrack_Cache.xml
+cvAutoTrack_Cache.faiss
+cache_kp.npy
+cache_desc.npy
+
+# ---- 从米哈游站点扒下来的 JS 包(第三方代码,不入库) ----
+_mhyjs/
+_mhyjs2/
+
+# ---- 跑脚本产生的图 / 中间产物 ----
+last_recv.jpg
+poi_map_test.png
+probe_mhy_*.png
+cmp_phone_vs_mhy.png
+minimap*.jpg
+phone_recv*.jpg
+shot.png
+_tile_samples.json
+_anchor_log.txt
+_mhy_maps.json
+_probe.jpg
+*.err
+_shot/
+_sea_vs_layer.png
+
+# ---- 语料(真机截图,体积大且含个人画面) ----
+corpus/
+
+# ---- 其它 ----
+*.tmp
+.vscode/
+.idea/
+
+# ---- 自建缓存:下载的瓦片/overlay + 生成的 npy/faiss(约 280 MB),不入库 -------
+_mhycache/

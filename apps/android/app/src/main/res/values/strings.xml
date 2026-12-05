@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">原神截图定位</string>
+    <string name="dialogue_accessibility_title">原神截图定位 · 对话点击</string>
+    <string name="dialogue_accessibility_description">开启自动跳过对话后，仅在原神处于前台且画面匹配时点击；沿用定位悬浮窗的截屏授权。</string>
+</resources>
